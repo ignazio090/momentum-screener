@@ -49877,5 +49877,66 @@
       "score": 4.0
     }
   ],
-  "2026-12-16": []
+  "2026-12-16": [
+    {
+      "ticker": "ILMN",
+      "price": 216.73500061035156,
+      "1D": 0.028740308264052675,
+      "1W": 0.022624318739785595,
+      "1M": 0.09462121520379577,
+      "6M": 0.3623421057225304,
+      "1J": 0.6474232641561342,
+      "news": [
+        {
+          "headline": "Cancer Tumor Profiling Market Forecast to Grow from $12.02 Billion (2026) to $19.87 Billion by 2031,",
+          "url": "https://finnhub.io/api/news?id=288fbf1595787dc2b7826ac8e5d5bd5ae671a98de1509d375693b7ee8d272fbd"
+        },
+        {
+          "headline": "S&P 500 Top Movers for Dec. 15, 2026: Oracle Leads Gainers, Pfizer Leads Losers",
+          "url": "https://finnhub.io/api/news?id=7e70abf22420eed8f13f980cbcf1cfa6a655c9d0dea05003ae7cd6756453ecdc"
+        }
+      ],
+      "score": 23.1
+    },
+    {
+      "ticker": "META",
+      "price": 665.1300048828125,
+      "1D": 0.011266244769435725,
+      "1W": 0.022219157985182852,
+      "1M": 0.062624241096912,
+      "6M": 0.17369128320574667,
+      "1J": 0.015524705485916553,
+      "news": [
+        {
+          "headline": "Coke, Mercedes-Benz take Santa out for a spin in holiday ad collaboration",
+          "url": "https://finnhub.io/api/news?id=3ad3c74e7b7d71223d05f85c79a58c5229eedcd17b6a45da54ff2180e0378e16"
+        },
+        {
+          "headline": "Meta Platforms (META) Launches Teen Safety Tools Tied To $18 Billion Settlement",
+          "url": "https://finnhub.io/api/news?id=9d92bd44ac55dc0cf2ed352e627bab0c96966c5db0ed5769fc02254db8c10cb3"
+        }
+      ],
+      "score": 5.7
+    },
+    {
+      "ticker": "AMT",
+      "price": 193.6750030517578,
+      "1D": 0.011199312306855181,
+      "1W": 0.015866820100271815,
+      "1M": 0.015387425155017821,
+      "6M": 0.0810590399960889,
+      "1J": 0.12518705934509528,
+      "news": [
+        {
+          "headline": "How a Roth IRA Could Protect Thousands in Annual Dividends From These 2 Tower REITs",
+          "url": "https://finnhub.io/api/news?id=55cfa7f7bfe6fb7c8b5a300aec68e8a25aa511d52a94c13525158aacb066d287"
+        },
+        {
+          "headline": "American Tower (NYSE:AMT) Sets Up a High-Quality Breakout With Strong Technicals",
+          "url": "https://finnhub.io/api/news?id=ff357cc6072449fbfdb3f6b8613421a29b04f583ee1d5ca5d5a10d0aca0bc67c"
+        }
+      ],
+      "score": 5.0
+    }
+  ]
 }
