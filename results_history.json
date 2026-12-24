@@ -1,657 +1,4 @@
 {
-  "2026-09-24": [
-    {
-      "ticker": "STX",
-      "price": 923.8599853515625,
-      "1D": 0.05303587858085768,
-      "1W": 0.17962664265099476,
-      "1M": 0.16259983259016866,
-      "6M": 1.237352340909536,
-      "1J": 3.0831461854712474,
-      "news": [
-        {
-          "headline": "Top Research Reports for Micron, Costco & Interactive Brokers",
-          "url": "https://finnhub.io/api/news?id=9cb79cbf5d4e61e89a84c38d126a849149b1b0ceb5e0c9bd00f48c07b57dd49e"
-        },
-        {
-          "headline": "Is SanDisk Stock Amplifying A Risk You Already Own?",
-          "url": "https://finnhub.io/api/news?id=1371ac14ddbc15f625d30065ac6a01ba1ec9b60198b21ea7609417c542c6244b"
-        }
-      ],
-      "score": 94.3
-    },
-    {
-      "ticker": "WDC",
-      "price": 473.69000244140625,
-      "1D": 0.019565209251988947,
-      "1W": 0.1360289734385019,
-      "1M": 0.08834133106866002,
-      "6M": 0.6004779819584392,
-      "1J": 3.3045238217060744,
-      "news": [
-        {
-          "headline": "Own ON Semiconductor For AI Power, Or Own Micron's Contracts?",
-          "url": "https://finnhub.io/api/news?id=ed026cc79d5fc406d5822cd7a7c8330aad434369d3ac15a602f6bc4f7c0dc684"
-        },
-        {
-          "headline": "Micron (MU) vs Western Digital (WDC): Which is a Better Stock to Buy",
-          "url": "https://finnhub.io/api/news?id=bce44b7037fb313ae9ae5a449b37e2ff168869772ac307a24118d28fde6bebc7"
-        }
-      ],
-      "score": 83.0
-    },
-    {
-      "ticker": "OKTA",
-      "price": 205.36000061035156,
-      "1D": 0.07332879655583462,
-      "1W": 0.09164366330343869,
-      "1M": 0.5679926601229138,
-      "6M": 1.6287761570686405,
-      "1J": 1.2273319675447862,
-      "news": [
-        {
-          "headline": "1 Cash-Heavy Stock for Long-Term Investors and 2 We Question",
-          "url": "https://finnhub.io/api/news?id=418667781898a9ffffe1661efadb4205dcd8f1dc337ccbc0707dd4df361a1bd3"
-        },
-        {
-          "headline": "Why Did META, MRNA, OKTA Stocks Surge To 52-Week Highs Today?",
-          "url": "https://finnhub.io/api/news?id=9aaf68e15d0065775a974bc9e14980dc6719bbe61d03873d66b7863e26a04c51"
-        }
-      ],
-      "score": 71.8
-    },
-    {
-      "ticker": "CRWD",
-      "price": 262.489990234375,
-      "1D": 0.0526969472998706,
-      "1W": 0.08754553186356433,
-      "1M": 0.376599540155712,
-      "6M": 1.721090553043137,
-      "1J": 1.1688906170205375,
-      "news": [
-        {
-          "headline": "US Stock Market Today: S&P 500 Futures Edge Higher On Strong Eurozone Activity Data",
-          "url": "https://finnhub.io/api/news?id=628e50a66af5ee39218b75f3af20af31d11e05cd4d0650cb9bb2510ca5a87161"
-        },
-        {
-          "headline": "Why CrowdStrike (CRWD) Stock Is Up Today",
-          "url": "https://finnhub.io/api/news?id=700bec643df228f9fec61a09d4287cebaad7c9061fe69f7f833ad555b3e2fbe6"
-        }
-      ],
-      "score": 68.1
-    },
-    {
-      "ticker": "HPE",
-      "price": 62.33000183105469,
-      "1D": 0.021301049938719823,
-      "1W": 0.10246393000124487,
-      "1M": 0.19183015265143222,
-      "6M": 1.4309724314639989,
-      "1J": 1.5689848519783636,
-      "news": [
-        {
-          "headline": "Hewlett Packard Enterprise (HPE) Brings Quantum Computing Into On Premises HPC",
-          "url": "https://finnhub.io/api/news?id=5ede1be09fda9ebff7f38b8280e7ad3a1baa9b4b2418b74cb100946632a1f07c"
-        },
-        {
-          "headline": "Is SanDisk Stock Amplifying A Risk You Already Own?",
-          "url": "https://finnhub.io/api/news?id=1371ac14ddbc15f625d30065ac6a01ba1ec9b60198b21ea7609417c542c6244b"
-        }
-      ],
-      "score": 66.3
-    },
-    {
-      "ticker": "ILMN",
-      "price": 255.3800048828125,
-      "1D": 0.06934091387122406,
-      "1W": 0.11553755756455508,
-      "1M": 0.14407312734629002,
-      "6M": 1.0236133998287678,
-      "1J": 1.5699909210437921,
-      "news": [
-        {
-          "headline": "Analysts Think 6 S&P 500 Stocks Are Grossly Overvalued",
-          "url": "https://finnhub.io/api/news?id=034d8b2b6aa966fa6d6b73fb0cdaae8497b33158ca3ff07e66397ac36760b3fc"
-        },
-        {
-          "headline": "3 Healthcare Stocks with Warning Signs",
-          "url": "https://finnhub.io/api/news?id=dc78c6148bdb8b0f980ac9d35410b43cb3c89937fe7e6742b7cbe19af0bad809"
-        }
-      ],
-      "score": 58.5
-    },
-    {
-      "ticker": "PANW",
-      "price": 393.29998779296875,
-      "1D": 0.057940546216693846,
-      "1W": 0.04698521012447581,
-      "1M": 0.12083213061836755,
-      "6M": 1.5668971717762,
-      "1J": 0.9350552904943112,
-      "news": [
-        {
-          "headline": "US Stock Market Today: S&P 500 Futures Edge Higher On Strong Eurozone Activity Data",
-          "url": "https://finnhub.io/api/news?id=628e50a66af5ee39218b75f3af20af31d11e05cd4d0650cb9bb2510ca5a87161"
-        },
-        {
-          "headline": "Dow Jones Futures Fall After Soaring Yields Hit Stocks, But Palantir Flashes Buy Signal; Trump-Xi On",
-          "url": "https://finnhub.io/api/news?id=118c30e7f0c2409f02a6b8ada7b3e6d9f11d2a762681f0acb19b7e98ccc64c9b"
-        }
-      ],
-      "score": 54.6
-    },
-    {
-      "ticker": "FTNT",
-      "price": 178.74000549316406,
-      "1D": 0.020030872859705083,
-      "1W": 0.040577522543734326,
-      "1M": 0.17599841458787968,
-      "6M": 1.2656864859428236,
-      "1J": 1.0961652694951527,
-      "news": [
-        {
-          "headline": "7 Cybersecurity Stocks Riding the AI Security Boom",
-          "url": "https://finnhub.io/api/news?id=da25796e4eae0cea3bc6a1e7b80a61b4a3aec136777d3693c64650857e1d4ace"
-        },
-        {
-          "headline": "Cisco Stock Looks Expensive Until You Price The Year It Already Guided",
-          "url": "https://finnhub.io/api/news?id=b67038caeb9680198b5ec7488bf6d46372aa5444e0aca22fa6ce111301ff91f1"
-        }
-      ],
-      "score": 52.0
-    },
-    {
-      "ticker": "DDOG",
-      "price": 251.49000549316406,
-      "1D": 0.026280360584390754,
-      "1W": 0.08969198322809183,
-      "1M": 0.11392125053806543,
-      "6M": 1.0398248327167545,
-      "1J": 0.8291511778699291,
-      "news": [
-        {
-          "headline": "Dow Jones Futures Fall After Soaring Yields Hit Stocks, But Palantir Flashes Buy Signal; Trump-Xi On",
-          "url": "https://finnhub.io/api/news?id=118c30e7f0c2409f02a6b8ada7b3e6d9f11d2a762681f0acb19b7e98ccc64c9b"
-        },
-        {
-          "headline": "Datadog (DDOG) Gains As Market Dips: What You Should Know",
-          "url": "https://finnhub.io/api/news?id=aec3b5bcfb25770e89c9e5cb3f038ff70741326cec86c5b80e947ce8e23c021e"
-        }
-      ],
-      "score": 42.0
-    },
-    {
-      "ticker": "NET",
-      "price": 352.3299865722656,
-      "1D": 0.001876683024800662,
-      "1W": 0.08526102940450724,
-      "1M": 0.2567504152012478,
-      "6M": 0.616192598955347,
-      "1J": 0.5781151806911727,
-      "news": [
-        {
-          "headline": "Zacks Investment Ideas feature highlights: Astera Labs, SpaceX, Cloudflare, NVIDIA and Meta Platform",
-          "url": "https://finnhub.io/api/news?id=c2fd5efbaf80de9259710f8533e0d5a5e411009a96ef3d87b814c21522f0c1e0"
-        },
-        {
-          "headline": "What Happens To Cloudflare Stock If Its Growth Cools?",
-          "url": "https://finnhub.io/api/news?id=543be4f73c42234b0ea004e795b55fe7114460dddcb21f0f5f87d5341a866256"
-        }
-      ],
-      "score": 30.8
-    },
-    {
-      "ticker": "MDB",
-      "price": 428.3599853515625,
-      "1D": 0.05170635450472584,
-      "1W": 0.13822604432128066,
-      "1M": 0.06374626326585146,
-      "6M": 0.7374868054547665,
-      "1J": 0.34298970663188055,
-      "news": [
-        {
-          "headline": "MongoDB investors have one number to watch",
-          "url": "https://finnhub.io/api/news?id=9f567d7cc43556bbe9c30507d092277c24418eea0c65f2074cf090ad392b7920"
-        },
-        {
-          "headline": "MongoDB Director Hope Cochran Sells 1,000 Shares",
-          "url": "https://finnhub.io/api/news?id=77ccad22376fea47341f054f6b33e00521b06061ce9739a335d6d55d837e6d24"
-        }
-      ],
-      "score": 26.7
-    },
-    {
-      "ticker": "S",
-      "price": 24.100000381469727,
-      "1D": 0.012605090505298342,
-      "1W": 0.040138122663508226,
-      "1M": 0.15754086141801937,
-      "6M": 0.8038922904780685,
-      "1J": 0.30552554586750064,
-      "news": [
-        {
-          "headline": "Where Will SentinelOne (S) Stock Be in 3 Years?",
-          "url": "https://finnhub.io/api/news?id=0ed90bfa8846f281ef265491d0337fb755d5efd90fa7179585471f9e8f345b67"
-        },
-        {
-          "headline": "Is CrowdStrike Stock A Buy Today As AI Threats Lift Demand?",
-          "url": "https://finnhub.io/api/news?id=89d4bbeeb2d0d03a735d0259c3816a4286a955d5a0cc38424a6f213ce9d54dc3"
-        }
-      ],
-      "score": 26.4
-    },
-    {
-      "ticker": "SWKS",
-      "price": 91.44999694824219,
-      "1D": 0.030538642660696814,
-      "1W": 0.06846595234351406,
-      "1M": 0.36778336992840965,
-      "6M": 0.6416556563584068,
-      "1J": 0.16188440608503304,
-      "news": [
-        {
-          "headline": "Analysts Think 6 S&P 500 Stocks Are Grossly Overvalued",
-          "url": "https://finnhub.io/api/news?id=034d8b2b6aa966fa6d6b73fb0cdaae8497b33158ca3ff07e66397ac36760b3fc"
-        },
-        {
-          "headline": "Skyworks Just Surged 33% in a Month: Is It Too Late to Buy SWKS Stock Now?",
-          "url": "https://finnhub.io/api/news?id=a7faa3152bd1cbdbb2bddfe146671e447eb2d331c62c66aabf2cc65f6b956774"
-        }
-      ],
-      "score": 25.4
-    },
-    {
-      "ticker": "ASML",
-      "price": 1744.6099853515625,
-      "1D": 0.019452843481833005,
-      "1W": 0.08887045302896235,
-      "1M": 0.0025745090632189292,
-      "6M": 0.2559683751255806,
-      "1J": 0.8226080194219788,
-      "news": [
-        {
-          "headline": "ASML vs. Intel: Which AI Chip Stock Is a Better Buy in 2026?",
-          "url": "https://finnhub.io/api/news?id=5c84178296358c5d1f44e6fedf939e44f4c51866e39c0e198a910c91a9a30441"
-        },
-        {
-          "headline": "Market Chatter: ASML Executive Warns Europe Will Fall Behind in Chip Development Due to Lack of Inve",
-          "url": "https://finnhub.io/api/news?id=55d2f77dacd633b0f492b1399b2a7454b7f74fb761877b70d46eb5835f2f64eb"
-        }
-      ],
-      "score": 23.8
-    },
-    {
-      "ticker": "KLAC",
-      "price": 187.86000061035156,
-      "1D": 0.021144748403745053,
-      "1W": 0.12249043932383945,
-      "1M": 0.0346422483472237,
-      "6M": 0.21978178539671217,
-      "1J": 0.7631946442481106,
-      "news": [
-        {
-          "headline": "KLA (KLAC) Is Deepening Its Role In Semiconductor Metrology",
-          "url": "https://finnhub.io/api/news?id=0508a3d1d26a4eca3ace5b7f0415dd81ba3670db4889c215710b3bff047423c0"
-        },
-        {
-          "headline": "Trump-Xi Summit Is Coming: 3 Areas Investors Should Watch",
-          "url": "https://finnhub.io/api/news?id=48aedb779bb9c0b7e7137ebc2cc9b35407dec67157527e2a49f8f41336ff8deb"
-        }
-      ],
-      "score": 23.2
-    },
-    {
-      "ticker": "ESTC",
-      "price": 91.27999877929688,
-      "1D": 0.01750083280399855,
-      "1W": 0.07350347041898055,
-      "1M": 0.09658819223764996,
-      "6M": 0.8277933778411914,
-      "1J": 0.05149177913161475,
-      "news": [
-        {
-          "headline": "Cantor Fitzgerald Reiterates Neutral on Elastic, Maintains $100 Price Target",
-          "url": "https://finnhub.io/api/news?id=9c769e05925e65950124fe5889115f62050f1cc77849e1278b5778e531d9afa5"
-        },
-        {
-          "headline": "Elastic N.V. (ESTC) Discusses New Metrics Offering and Observability Platform Enhancements Transcrip",
-          "url": "https://finnhub.io/api/news?id=de7f467d7b51b00d6ed84daf5232a673aa297f4c106be3a81bd7a24b3126321a"
-        }
-      ],
-      "score": 21.3
-    },
-    {
-      "ticker": "TXN",
-      "price": 272.6199951171875,
-      "1D": 0.00646066390351907,
-      "1W": 0.04584333093137321,
-      "1M": 0.05283074282381998,
-      "6M": 0.3996449188399909,
-      "1J": 0.5363659315629112,
-      "news": [
-        {
-          "headline": "Does Texas Instruments' (TXN) Richer Dividend Signal Enduring Strength in Its Cash-Heavy Business Mo",
-          "url": "https://finnhub.io/api/news?id=5389fbdfc87df7ce01ca2bf2d3baa9431aed785be632b30368b35a6b5b6e9f83"
-        },
-        {
-          "headline": "Own ON Semiconductor For AI Power, Or Own Micron's Contracts?",
-          "url": "https://finnhub.io/api/news?id=ed026cc79d5fc406d5822cd7a7c8330aad434369d3ac15a602f6bc4f7c0dc684"
-        }
-      ],
-      "score": 20.8
-    },
-    {
-      "ticker": "BIIB",
-      "price": 227.52999877929688,
-      "1D": 0.03861775310281305,
-      "1W": 0.053330885447045236,
-      "1M": 0.04314140781570136,
-      "6M": 0.20271702922221954,
-      "1J": 0.6332639635830717,
-      "news": [
-        {
-          "headline": "How Investors May Respond To Biogen (BIIB) Advancing At-Home LEQEMBI Pen And Kidney Disease Data",
-          "url": "https://finnhub.io/api/news?id=753b4b7d69cafaf06738b203d4001dfd2442cbbc6f3b9d9f5df6199f75fc27d0"
-        },
-        {
-          "headline": "Novo Nordisk Stock Slides After Unveiling Long Term Pipeline Growth Targets",
-          "url": "https://finnhub.io/api/news?id=39daa93f12fb1aaac7873cc98266cd588a5e81be0a76291af138bb4bd2206c12"
-        }
-      ],
-      "score": 19.4
-    },
-    {
-      "ticker": "DE",
-      "price": 709.47998046875,
-      "1D": 0.0361456350765549,
-      "1W": 0.05976371087056174,
-      "1M": 0.09379619580405893,
-      "6M": 0.23427638480101587,
-      "1J": 0.5230292245903789,
-      "news": [
-        {
-          "headline": "Deere: Time To Take Some Profits (Downgrade To Sell)",
-          "url": "https://finnhub.io/api/news?id=07f1eec2e835bb7d17cde00681b433c2416926a07f5cc16286e7e4b6d9a188ac"
-        },
-        {
-          "headline": "Top 3 Industrials Stocks That May Fall Off A Cliff This Quarter",
-          "url": "https://finnhub.io/api/news?id=8e36f1f944d060c3c978884a41d63b7808efcd8cab39f72c4e26dd0a7f088bd1"
-        }
-      ],
-      "score": 18.9
-    },
-    {
-      "ticker": "ADI",
-      "price": 385.2300109863281,
-      "1D": 0.005822482993023825,
-      "1W": 0.06405370095589542,
-      "1M": 0.04104241001752085,
-      "6M": 0.2031864113854573,
-      "1J": 0.5805496444387878,
-      "news": [
-        {
-          "headline": "3 US AI Chip Stocks in Focus After Trump Xi AI Talks",
-          "url": "https://finnhub.io/api/news?id=a5f65c4be35eb14af5cd8c45766db6da67334bca33264f10f24ca499cf822542"
-        },
-        {
-          "headline": "Own ON Semiconductor For AI Power, Or Own Micron's Contracts?",
-          "url": "https://finnhub.io/api/news?id=ed026cc79d5fc406d5822cd7a7c8330aad434369d3ac15a602f6bc4f7c0dc684"
-        }
-      ],
-      "score": 17.9
-    },
-    {
-      "ticker": "TMO",
-      "price": 665.2999877929688,
-      "1D": 0.009927709530623385,
-      "1W": 0.02601667922171915,
-      "1M": 0.05895912190604724,
-      "6M": 0.35802386847384765,
-      "1J": 0.4212622641896907,
-      "news": [
-        {
-          "headline": "Oxidative Stress Assay Market Outlook 2026-2035 - Featuring Profiles of Thermo Fisher Scientific, Me",
-          "url": "https://finnhub.io/api/news?id=bd27b9bb9b2b0b268044c23cb8fdac5a578450f4f0403036d33660fc90fa0f5d"
-        },
-        {
-          "headline": "Reusable Bioreactors Market Outlook 2026-2035 - Featuring Profiles of Sartorius, Thermo Fisher Scien",
-          "url": "https://finnhub.io/api/news?id=97948defd59c8e141c81e3c3f6e863499512d8e5b4db02eabe70c90f37573ad3"
-        }
-      ],
-      "score": 17.5
-    },
-    {
-      "ticker": "ON",
-      "price": 74.0999984741211,
-      "1D": 0.03318456794352291,
-      "1W": 0.1126126151926909,
-      "1M": 0.030168193517846664,
-      "6M": 0.1743264701426479,
-      "1J": 0.46965492195834246,
-      "news": [
-        {
-          "headline": "Own ON Semiconductor For AI Power, Or Own Micron's Contracts?",
-          "url": "https://finnhub.io/api/news?id=ed026cc79d5fc406d5822cd7a7c8330aad434369d3ac15a602f6bc4f7c0dc684"
-        },
-        {
-          "headline": "Wall Street Picks 3 Chip Stock Winners for the AI Boom",
-          "url": "https://finnhub.io/api/news?id=7f59af26ab8f3ae3a1d8c36c4de2c57d8c9170c7ab3753c93e61a386086db9ba"
-        }
-      ],
-      "score": 16.4
-    },
-    {
-      "ticker": "GLBE",
-      "price": 41.2400016784668,
-      "1D": 0.03905273634136015,
-      "1W": 0.11670732027280714,
-      "1M": 0.03462120037591898,
-      "6M": 0.28313635537122206,
-      "1J": 0.1182212712602392,
-      "news": [],
-      "score": 11.8
-    },
-    {
-      "ticker": "GEV",
-      "price": 951.8200073242188,
-      "1D": 0.005918324273934346,
-      "1W": 0.028894463990288107,
-      "1M": 0.010317410030963956,
-      "6M": 0.030980480771926076,
-      "1J": 0.50610395046376,
-      "news": [
-        {
-          "headline": "GE Vernova, Hitachi, and Samsung Are Bringing Small Modular Reactors to Europe",
-          "url": "https://finnhub.io/api/news?id=5e86689fd330df6cca67e52f8e6a05d7839de6fd8daaa2134a951ae69abd6045"
-        },
-        {
-          "headline": "4 Risks That Could Derail the AI Trade",
-          "url": "https://finnhub.io/api/news?id=5dbfaa5668140b0312d9aefdf34df48ccc47850256189db82c2a3a30759d9c5b"
-        }
-      ],
-      "score": 11.6
-    },
-    {
-      "ticker": "ETN",
-      "price": 438.760009765625,
-      "1D": 0.007647652081521316,
-      "1W": 0.10296637312611862,
-      "1M": 0.07362907810511886,
-      "6M": 0.17614671393955855,
-      "1J": 0.20387449409730649,
-      "news": [
-        {
-          "headline": "Ampace to Spotlight Modular AI Data Center Power at Data Center World Asia (DCWA)",
-          "url": "https://finnhub.io/api/news?id=d34d4681dedad437c5dce01dbcbe47e70eb8c93499f3f82a9c03110379018b59"
-        },
-        {
-          "headline": "Why Does Vertiv Cost The Most In A Group It Does Not Out-Grow?",
-          "url": "https://finnhub.io/api/news?id=2c807570686d5cc6f996a7b525c43ec2faf68df36eded367f74404f8519e3df9"
-        }
-      ],
-      "score": 11.3
-    },
-    {
-      "ticker": "ROK",
-      "price": 432.8900146484375,
-      "1D": 0.018828401996265693,
-      "1W": 0.04330955518932306,
-      "1M": 0.007447257764549951,
-      "6M": 0.207716648127265,
-      "1J": 0.2799599651012048,
-      "news": [
-        {
-          "headline": "More Than One-Third of Industrial Organizations See Cybersecurity Risk as a Top Obstacle to Growth, ",
-          "url": "https://finnhub.io/api/news?id=1fcd1b39e5de84d0258a59f890b3cb981e31c9a845e46fb4d6fbe938b8a1cf60"
-        },
-        {
-          "headline": "Did Rockwell\u2019s (ROK) AI-Powered Cyber Push Quietly Redefine Its Industrial Reliability Narrative?",
-          "url": "https://finnhub.io/api/news?id=497167bdd6d4371968a1ddc4167a68e74e896058d9829933cd86abf89aea0a02"
-        }
-      ],
-      "score": 11.1
-    },
-    {
-      "ticker": "ABBV",
-      "price": 265.0799865722656,
-      "1D": 0.002268510136928703,
-      "1W": 0.009790014517675572,
-      "1M": 0.0021170330479818905,
-      "6M": 0.2992644676007727,
-      "1J": 0.2277234566002704,
-      "news": [
-        {
-          "headline": "Prediction: Here's What $10,000 Invested in AbbVie Stock With Dividends Reinvested Could Be Worth in",
-          "url": "https://finnhub.io/api/news?id=9258a6d00d3614d0e5337d02dd5c59e60fb4ec259b482055858fd42be153d261"
-        },
-        {
-          "headline": "Nvidia Backed This AI Drug Startup. AbbVie Just Became a Partner Before Its IPO",
-          "url": "https://finnhub.io/api/news?id=68d0c47e436df7dea5a9b1c0e4f840488ea26b6b11d592882fd774625d92c6e3"
-        }
-      ],
-      "score": 10.8
-    },
-    {
-      "ticker": "GILD",
-      "price": 151.3699951171875,
-      "1D": 0.005379898855793495,
-      "1W": 0.024986474975708686,
-      "1M": 0.03736222919152186,
-      "6M": 0.10822350263851727,
-      "1J": 0.35586441142669073,
-      "news": [
-        {
-          "headline": "Gilead: HIV Growth Is Not Enough At The Current Price",
-          "url": "https://finnhub.io/api/news?id=4f8da2f8f429efeb7587bc2679fe4be78cd0979e03c7490cc84e8d7371bca325"
-        },
-        {
-          "headline": "Gilead Sciences (GILD) Stock Moves 1.40%: What You Should Know",
-          "url": "https://finnhub.io/api/news?id=2bb88f53cb4d4703766d2fa783a1a72c4549b016bccb4007a1523e3807e81a50"
-        }
-      ],
-      "score": 10.6
-    },
-    {
-      "ticker": "PLTR",
-      "price": 191.7899932861328,
-      "1D": 0.03675867663683068,
-      "1W": 0.1000917592909783,
-      "1M": 0.09039737308350988,
-      "6M": 0.2376741415626807,
-      "1J": 0.050616215173413144,
-      "news": [
-        {
-          "headline": "ONDS Stock Set To Snap 4-Week Slide \u2014 Retail Bulls See Palantir-Style Play In Fresh Defense Deals",
-          "url": "https://finnhub.io/api/news?id=2418ce6556b61dfa8502d59db928117e2b256d1d9c68a19dc2910be4511492ba"
-        },
-        {
-          "headline": "Palantir faces a $330 million test U.S. investors should watch closely",
-          "url": "https://finnhub.io/api/news?id=a82a26a75f2898ff4c3775d41af458dd81f8fa1c5e47004741ea8b544792c168"
-        }
-      ],
-      "score": 10.3
-    },
-    {
-      "ticker": "DHR",
-      "price": 221.55999755859375,
-      "1D": 0.026501118039997766,
-      "1W": 0.06335187612581719,
-      "1M": 0.029984644739626296,
-      "6M": 0.18884803745977344,
-      "1J": 0.1764417637200439,
-      "news": [
-        {
-          "headline": "Danaher Isn't Anything Special, Even After Absorbing Masimo",
-          "url": "https://finnhub.io/api/news?id=7a37969885fd72539f9794fa81246294a8d812436cceaac8ff4432f5c912e606"
-        },
-        {
-          "headline": "Danaher (DHR) Stock Looks Reasonable On Label Free Detection Growth",
-          "url": "https://finnhub.io/api/news?id=26ef569c26c0428324e406a0d7f96ebc49ec6308d61250cce4ddbedcd04bb932"
-        }
-      ],
-      "score": 9.7
-    },
-    {
-      "ticker": "MCHP",
-      "price": 75.52999877929688,
-      "1D": 0.010029419794636856,
-      "1W": 0.08535713111069694,
-      "1M": 0.017787356301159275,
-      "6M": 0.17197354808594634,
-      "1J": 0.19777928759130695,
-      "news": [
-        {
-          "headline": "How Far Can Applied Materials Stock Move On You In A Year?",
-          "url": "https://finnhub.io/api/news?id=83efc5635e9ae9b03df96fb5bdb96b5164d0fb8a7297ee891da12aea137a6d9d"
-        },
-        {
-          "headline": "Microchip (MCHP) Closes its Hailo Deal. Why the Chipmaker is Buying Edge AI on the Cheap",
-          "url": "https://finnhub.io/api/news?id=76c8f40cd75ff3fac04c16ce5b938f531d033c7a1b33e8af28274ee00ec53525"
-        }
-      ],
-      "score": 9.7
-    },
-    {
-      "ticker": "NXPI",
-      "price": 235.44000244140625,
-      "1D": 0.013037299305334793,
-      "1W": 0.07516671401504264,
-      "1M": 0.06320561903674503,
-      "6M": 0.2008586836811576,
-      "1J": 0.06195629940433306,
-      "news": [
-        {
-          "headline": "Own ON Semiconductor For AI Power, Or Own Micron's Contracts?",
-          "url": "https://finnhub.io/api/news?id=ed026cc79d5fc406d5822cd7a7c8330aad434369d3ac15a602f6bc4f7c0dc684"
-        },
-        {
-          "headline": "NXP Semiconductors (NXPI) Beats Stock Market Upswing: What Investors Need to Know",
-          "url": "https://finnhub.io/api/news?id=e44508fc789107a9facf399ef19ffcbbd7a8d3637d19395b8cd01e84a5f3758b"
-        }
-      ],
-      "score": 8.3
-    },
-    {
-      "ticker": "PFE",
-      "price": 28.18000030517578,
-      "1D": 0.015861591120693845,
-      "1W": 0.02622000162812285,
-      "1M": 0.007508079977714639,
-      "6M": 0.06841184694493778,
-      "1J": 0.2497442050257622,
-      "news": [
-        {
-          "headline": "Pfizer (NYSE:PFE) Nears Breakout as Technical Strength and Setup Quality Reach Top Marks",
-          "url": "https://finnhub.io/api/news?id=401638cdac1ac45a51af5f94042179140dd1a891da5b1c6891a2ab9b1c3f1a69"
-        },
-        {
-          "headline": "Moderna Stock Hits a New High as CEO Says It\u2019s More Than Covid Vaccines",
-          "url": "https://finnhub.io/api/news?id=f60528ea6c067597ae132ae73d0b61262326523dc883c9700c5efb29ee1c5b86"
-        }
-      ],
-      "score": 7.4
-    }
-  ],
   "2026-09-25": [
     {
       "ticker": "MRNA",
@@ -50389,5 +49736,1318 @@
       "score": 3.9
     }
   ],
-  "2026-12-23": []
+  "2026-12-23": [],
+  "2026-12-24": [
+    {
+      "ticker": "MRNA",
+      "price": 252.1199951171875,
+      "1D": 0.011271098576515504,
+      "1W": 0.1416926732177955,
+      "1M": 0.18879664721065553,
+      "6M": 3.172790512376616,
+      "1J": 6.807989717211503,
+      "news": [
+        {
+          "headline": "Moderna (MRNA) Is Up 717%, But The Story Isn't Finished",
+          "url": "https://finnhub.io/api/news?id=a4e6a5ad960299ddb8a7b56e94ab5f074ad845ff80407c66f55b49af0f17f445"
+        },
+        {
+          "headline": "Can Moderna (MRNA) Justify A Premium On Future Cash Flow?",
+          "url": "https://finnhub.io/api/news?id=8dedeaf539c4dff9c1044f5808c56ef047bd78b6bd2c98eac1d7e350b604bad9"
+        }
+      ],
+      "score": 206.5
+    },
+    {
+      "ticker": "S",
+      "price": 34.31999969482422,
+      "1D": 0.008818319606814829,
+      "1W": 0.07755099792060076,
+      "1M": 0.4013883224000225,
+      "6M": 1.2698412668377603,
+      "1J": 1.3267796403270657,
+      "news": [
+        {
+          "headline": "Madrigal Pharmaceuticals: Still On Track To Lead MASH Treatment Space",
+          "url": "https://finnhub.io/api/news?id=2dd1675b012a3a0d4f88ad39eeb44ee773788dd66c9b3aee5450250e523ccac1"
+        },
+        {
+          "headline": "Fastly vs. SentinelOne: Which Cloud Tech Stock Is a Better Buy for 2027?",
+          "url": "https://finnhub.io/api/news?id=2a3be4f0d4f92b381ee23c03f6af938d6ef744b55342a68367aefa365b4b9071"
+        }
+      ],
+      "score": 61.7
+    },
+    {
+      "ticker": "PANW",
+      "price": 496.6000061035156,
+      "1D": 0.00754747846098483,
+      "1W": 0.09078133434488826,
+      "1M": 0.4050873338275829,
+      "6M": 0.7408679418875838,
+      "1J": 1.6398044811460022,
+      "news": [
+        {
+          "headline": "Yorkville Ives maintains 'outperform' rating on Palo Alto Networks on AI threats and quantum securit",
+          "url": "https://finnhub.io/api/news?id=36616c02802b427e407053e83f70183c73a0ba91ccca73e41a7723dd3d155ca5"
+        },
+        {
+          "headline": "IBM, PANW And Anthropic\u2019s Enterprise Rivals: The 2027 Tech Trades This Strategist Is Watching",
+          "url": "https://finnhub.io/api/news?id=8af03b0e3992272579e83e794fbe6082a8bc66f1f9be291d532488eaca79abcd"
+        }
+      ],
+      "score": 57.7
+    },
+    {
+      "ticker": "OKTA",
+      "price": 231.07000732421875,
+      "1D": 0.022659926732149463,
+      "1W": 0.10274894878270847,
+      "1M": 0.12017650131676219,
+      "6M": 0.9486422985001529,
+      "1J": 1.5945431580794143,
+      "news": [
+        {
+          "headline": "Any Investor Could Have Made Money on Palo Alto\u2019s Earnings, If They Looked",
+          "url": "https://finnhub.io/api/news?id=487c9e6729f5f4334beeb359aa270e9f3ade5e3daf2e0a20e1e6e2b0182d8e84"
+        },
+        {
+          "headline": "Adobe vs. Okta: Which Stock Is a Better Buy for 2027?",
+          "url": "https://finnhub.io/api/news?id=0ebcc37cacd6218fae0a9f666b03ec113680a80bb19508fbbe2036cfbad651fa"
+        }
+      ],
+      "score": 55.8
+    },
+    {
+      "ticker": "FTNT",
+      "price": 199.41000366210938,
+      "1D": 0.013622772290820286,
+      "1W": 0.1451788782542677,
+      "1M": 0.5210525886982542,
+      "6M": 0.37259089577116855,
+      "1J": 1.4722290430019367,
+      "news": [
+        {
+          "headline": "Any Investor Could Have Made Money on Palo Alto\u2019s Earnings, If They Looked",
+          "url": "https://finnhub.io/api/news?id=487c9e6729f5f4334beeb359aa270e9f3ade5e3daf2e0a20e1e6e2b0182d8e84"
+        },
+        {
+          "headline": "3 Cybersecurity Stocks Reaching New Highs: Is There More Upside Ahead?",
+          "url": "https://finnhub.io/api/news?id=87a2fe981da6a014ebd4c9a3aa63ee3964c6d1ec15b7b459359c7c86d0a40453"
+        }
+      ],
+      "score": 50.5
+    },
+    {
+      "ticker": "NET",
+      "price": 395.3699951171875,
+      "1D": 0.01744769253761608,
+      "1W": 0.1344580759188986,
+      "1M": 0.3580530638754818,
+      "6M": 0.7691516139064734,
+      "1J": 0.9565023334061992,
+      "news": [
+        {
+          "headline": "Anthropic was 2026's biggest market mover \u2014 and it didn't have a ticker for 10 months: Chart of the ",
+          "url": "https://finnhub.io/api/news?id=d505bfdfb17f3db95910969be18b2ad4f4d54791f626dcb2c4a9ea5c62c4be62"
+        },
+        {
+          "headline": "Cloudflare (NET) Stock Could Be Overvalued Following Its Record AI Deal",
+          "url": "https://finnhub.io/api/news?id=c840e49c9d95a5db20e9ae67e3e2325a40556f22d14005d50b22e110f6ca510d"
+        }
+      ],
+      "score": 44.7
+    },
+    {
+      "ticker": "VLO",
+      "price": 367.2900085449219,
+      "1D": 0.004375307207836481,
+      "1W": 0.10138537976712457,
+      "1M": 0.11910418916508857,
+      "6M": 0.5264511443666438,
+      "1J": 1.270375017602663,
+      "news": [
+        {
+          "headline": "Energy Stocks Still Look Cheap Heading Into 2027",
+          "url": "https://finnhub.io/api/news?id=34c9256ad5703a20d42c469e91185a596dc7c4ee5e08b444f264d7d12ed1e2a0"
+        },
+        {
+          "headline": "How Reinvesting Valero Energy (VLO) Dividends Increased Quarterly Income by 16% Without a Dividend H",
+          "url": "https://finnhub.io/api/news?id=e20040da5d395abcd853c6810ada44fc01d04b07c7cd2e39397389dc0c7ecb64"
+        }
+      ],
+      "score": 40.4
+    },
+    {
+      "ticker": "CRWD",
+      "price": 257.07000732421875,
+      "1D": 0.014242880591520374,
+      "1W": 0.09331009222893959,
+      "1M": 0.2301766082334226,
+      "6M": 0.5278594981662791,
+      "1J": 1.147439723417079,
+      "news": [
+        {
+          "headline": "S&P 500 At 8,000 In Early 2027? Fund Manager Names NVDA, AVGO, AMZN Among Top Picks",
+          "url": "https://finnhub.io/api/news?id=dff2f54156d38d438d18eeb6f5b88406a60b05f9bb15f8694ad3e5a63b84f805"
+        },
+        {
+          "headline": "The Zacks Analyst Blog Highlights Amazon, Texas, CrowdStrike, High Roller and Natural Alternatives",
+          "url": "https://finnhub.io/api/news?id=85fa606e247341609b1b0f0d832756c43cbb25d7aef85ea235169cbafe1ffaaa"
+        }
+      ],
+      "score": 40.3
+    },
+    {
+      "ticker": "ZS",
+      "price": 287.239990234375,
+      "1D": 0.015915682801961484,
+      "1W": 0.09570855205817001,
+      "1M": 0.25300987328296193,
+      "6M": 1.2569340599571994,
+      "1J": 0.2525727414105104,
+      "news": [
+        {
+          "headline": "Zscaler (ZS) Up 22.1% Since Last Earnings Report: Can It Continue?",
+          "url": "https://finnhub.io/api/news?id=d15f1ba061eb094b7dc199ff7bb9f017b02316c6a02cbbe675ad19d688853582"
+        },
+        {
+          "headline": "Is Cisco Stock Riskier Than Its Run Suggests?",
+          "url": "https://finnhub.io/api/news?id=31671cbb59843e52ba7bfda58f7df46f12f4311a6ed2965a87f87652e653fbf1"
+        }
+      ],
+      "score": 37.5
+    },
+    {
+      "ticker": "PSX",
+      "price": 251.75999450683594,
+      "1D": 0.00179060504004529,
+      "1W": 0.07141032889775605,
+      "1M": 0.061293285605395445,
+      "6M": 0.5085061190187408,
+      "1J": 1.0008362615929582,
+      "news": [
+        {
+          "headline": "CVI Falls 18.9% in a Month as Debt Clouds Its Refinery Expansion",
+          "url": "https://finnhub.io/api/news?id=9430e2a5d9e46707a58411fdf94cda714459fdc0ccb127654dc4f5fa6c6f35ea"
+        },
+        {
+          "headline": "Is CVI's Low Valuation Enough to Offset Debt and Earnings Risks?",
+          "url": "https://finnhub.io/api/news?id=544d76682303db0497b93d0f837cc6c248a9fc4109818aba90f140c217b7395e"
+        }
+      ],
+      "score": 32.9
+    },
+    {
+      "ticker": "BIIB",
+      "price": 300.6300048828125,
+      "1D": 0.008182710424323182,
+      "1W": 0.0059225711637770646,
+      "1M": 0.17108805613208855,
+      "6M": 0.5062378395652097,
+      "1J": 0.7196544576575168,
+      "news": [
+        {
+          "headline": "UBS Picks Top Pharma and Biotech Stocks for 2027 as Major Drug Catalysts Approach",
+          "url": "https://finnhub.io/api/news?id=4c871251f14116ccbafccda1f228fcd39a238dd88e1694a01784c96005b9678e"
+        },
+        {
+          "headline": "UBS names top large-cap pharma and biotech stocks to watch in 2027",
+          "url": "https://finnhub.io/api/news?id=4a14c3d50ff120255a0d14abdd75b781279e9733315a8f72bb8b0a091bd07b09"
+        }
+      ],
+      "score": 28.2
+    },
+    {
+      "ticker": "PLTR",
+      "price": 207.8300018310547,
+      "1D": 0.010109364913996052,
+      "1W": 0.13593131943901768,
+      "1M": 0.30415412296098254,
+      "6M": 0.8311013377185436,
+      "1J": 0.07057124918176484,
+      "news": [
+        {
+          "headline": "What Palantir Technologies (PLTR) Doubters Overlooked",
+          "url": "https://finnhub.io/api/news?id=76c59f6e71598dc34558195d1c965d6a90396b3a865548c1799c1eb9b6d94b38"
+        },
+        {
+          "headline": "Is Buying Commvault Stock Near A High A Mistake?",
+          "url": "https://finnhub.io/api/news?id=bc1bc12eecf4e33e6066f941842b28fa3e7d35aae77ee67ea2621a229c6c27cd"
+        }
+      ],
+      "score": 27.0
+    },
+    {
+      "ticker": "HPE",
+      "price": 49.95000076293945,
+      "1D": 0.02926029300145702,
+      "1W": 0.12601442911800692,
+      "1M": 0.04395319480973821,
+      "6M": 0.03092160225210759,
+      "1J": 1.0638520783066634,
+      "news": [
+        {
+          "headline": "What Does HPE Stock's Record Sales Growth Really Show?",
+          "url": "https://finnhub.io/api/news?id=f4c147ad09aba31dee2acfa44e40b99c66146779c5e1a1b71808dab104915028"
+        },
+        {
+          "headline": "Dell Is Up 173% in 2026 but 41% Off Its High: Take Profits, or Buy More?",
+          "url": "https://finnhub.io/api/news?id=d680d30ff2ff7f2525f94bc4ee10a01ffb4739c3c22f929f4d06bf47f2480b2b"
+        }
+      ],
+      "score": 25.9
+    },
+    {
+      "ticker": "CSCO",
+      "price": 131.08999633789062,
+      "1D": 0.0035982333354204845,
+      "1W": 0.09105280626779994,
+      "1M": 0.35423545666417344,
+      "6M": 0.10323637177326746,
+      "1J": 0.7113162697983478,
+      "news": [
+        {
+          "headline": "Former CFTC Chair: Nothing you do with money is private anymore",
+          "url": "https://finnhub.io/api/news?id=efa96887a055ae87d9eb0a04be25793be65a14434b0251216d1b9beab1a48943"
+        },
+        {
+          "headline": "Any Investor Could Have Made Money on Palo Alto\u2019s Earnings, If They Looked",
+          "url": "https://finnhub.io/api/news?id=487c9e6729f5f4334beeb359aa270e9f3ade5e3daf2e0a20e1e6e2b0182d8e84"
+        }
+      ],
+      "score": 25.3
+    },
+    {
+      "ticker": "REGN",
+      "price": 1043.3399658203125,
+      "1D": 0.010802299040883664,
+      "1W": 0.02036140700561238,
+      "1M": 0.10729747902207977,
+      "6M": 0.6772096326355524,
+      "1J": 0.33530845133552856,
+      "news": [
+        {
+          "headline": "What Eli Lilly's Worst Falls Did to $500,000",
+          "url": "https://finnhub.io/api/news?id=bcd22104340bd74e5338172f064b6ff00a9aec25b15f6f5cc3d2e9c2a7e046e0"
+        },
+        {
+          "headline": "Gilead (GILD) Stock: Can Zenddmya Challenge Carvykti?",
+          "url": "https://finnhub.io/api/news?id=07789b015e93dcba329a573a45094d0bf79b6bbeb3365e39d4ebb339aa08a1d0"
+        }
+      ],
+      "score": 23.0
+    },
+    {
+      "ticker": "NUE",
+      "price": 274.0799865722656,
+      "1D": 0.017258634980849917,
+      "1W": 0.1248460250059774,
+      "1M": 0.10449322310520762,
+      "6M": 0.14504385462758945,
+      "1J": 0.6939796082348689,
+      "news": [
+        {
+          "headline": "The Zacks Analyst Blog Highlights Assurant, BrightSpring, United Rentals, Nucor and Humana",
+          "url": "https://finnhub.io/api/news?id=2cc2f4bcc923cfcd223c44119bcfd43401bf286af9b15ee869f51bad06358cc8"
+        },
+        {
+          "headline": "Goldman Sachs Flags a Hidden Opportunity in Steel Stocks",
+          "url": "https://finnhub.io/api/news?id=973bb0138c1486040cd8c2d69df3b514175a6d3e81f23e136a218f7c145b8383"
+        }
+      ],
+      "score": 21.7
+    },
+    {
+      "ticker": "SHOP",
+      "price": 178.47999572753906,
+      "1D": 0.014033300936255606,
+      "1W": 0.06073934122402408,
+      "1M": 0.3289649417115407,
+      "6M": 0.5632828115091125,
+      "1J": 0.052792998364223236,
+      "news": [
+        {
+          "headline": "Could You Have Held Shopify Through Every Fall?",
+          "url": "https://finnhub.io/api/news?id=a57d803020c2867a56339bf74c8c8d79e69f108627a3156b1a01d6979250bb57"
+        },
+        {
+          "headline": "Shopify (SHOP) Merchants Face Data Risk As New Backup Tool Arrives",
+          "url": "https://finnhub.io/api/news?id=0d6f1bca18156b637970b8cde80698215b3b09b6564ec89cc1f1b0091c3c0741"
+        }
+      ],
+      "score": 20.4
+    },
+    {
+      "ticker": "EAT",
+      "price": 215.60000610351562,
+      "1D": 0.012064062990871658,
+      "1W": 0.06907327843034294,
+      "1M": 0.1337820885122087,
+      "6M": 0.2692059357203169,
+      "1J": 0.4487299791204163,
+      "news": [
+        {
+          "headline": "Here's Why Brinker International (EAT) Fell More Than Broader Market",
+          "url": "https://finnhub.io/api/news?id=b029f87a539df0a55d9adabfb4450742c7bbe76f9f52a74347cee3e55c744c63"
+        },
+        {
+          "headline": "Brinker International, Inc. (EAT) Is a Trending Stock: Facts to Know Before Betting on It",
+          "url": "https://finnhub.io/api/news?id=810e3174fc3dc084c3223999abe5a5086b6dff34d9c02db7594a4f773f2a71e5"
+        }
+      ],
+      "score": 18.7
+    },
+    {
+      "ticker": "AMGN",
+      "price": 473.8800048828125,
+      "1D": 0.014819285494183682,
+      "1W": 0.014927932933617617,
+      "1M": 0.055318002550335414,
+      "6M": 0.364147692107664,
+      "1J": 0.4672225093614203,
+      "news": [
+        {
+          "headline": "Amgen vs. Johnson & Johnson: Which Healthcare Stock Is a Better Buy for 2027?",
+          "url": "https://finnhub.io/api/news?id=a07a92370c5c666d7684fe5791311e3008f6a2f047a97f907a6d63e9919367d1"
+        },
+        {
+          "headline": "FDA Accepts Merck, Moderna's Filing for Personalized Cancer Therapy",
+          "url": "https://finnhub.io/api/news?id=eccb55c154ab5349f644ad4d745716f4a2044a7c56fe27828896c87197e79b31"
+        }
+      ],
+      "score": 18.3
+    },
+    {
+      "ticker": "COP",
+      "price": 135.3699951171875,
+      "1D": 0.0009611773051133752,
+      "1W": 0.09575841115420683,
+      "1M": 0.024056226772450468,
+      "6M": 0.2829170356915278,
+      "1J": 0.5018254367348818,
+      "news": [
+        {
+          "headline": "Energy Stocks Still Look Cheap Heading Into 2027",
+          "url": "https://finnhub.io/api/news?id=34c9256ad5703a20d42c469e91185a596dc7c4ee5e08b444f264d7d12ed1e2a0"
+        },
+        {
+          "headline": "Are Middle East Supply Risks Altering The Investment Case For ConocoPhillips Stock?",
+          "url": "https://finnhub.io/api/news?id=254b6beef811d6ddd122b38be9718857dbd4f499ebf221cd83567d35cf64edd1"
+        }
+      ],
+      "score": 18.1
+    },
+    {
+      "ticker": "TMO",
+      "price": 719.780029296875,
+      "1D": 0.002409360815148517,
+      "1W": 0.03053907468974488,
+      "1M": 0.046801938960677095,
+      "6M": 0.46451764170564885,
+      "1J": 0.2454244979993053,
+      "news": [
+        {
+          "headline": "Thermo Fisher Scientific (TMO) Stock Fair Value Edges Higher After Bullish Analyst Revisions",
+          "url": "https://finnhub.io/api/news?id=012430b353000858da1adfd0051b7d81c50256eed009815efd298ad9c2610c9a"
+        },
+        {
+          "headline": "How One Lab Order Can Lead to Years of Sales for Thermo Fisher (TMO)",
+          "url": "https://finnhub.io/api/news?id=713383b1915c650766defb0b793a7d3313cf4ef54efa8c689ebdaeb32f1b9399"
+        }
+      ],
+      "score": 15.8
+    },
+    {
+      "ticker": "DIS",
+      "price": 134.94000244140625,
+      "1D": 0.02111243794008301,
+      "1W": 0.06891638723746836,
+      "1M": 0.13069197480250289,
+      "6M": 0.3551258529654643,
+      "1J": 0.21030142067701885,
+      "news": [
+        {
+          "headline": "Disney World\u2019s $499 perk sends loud message on consumers",
+          "url": "https://finnhub.io/api/news?id=d5c4be27b4bb4b93683a2a908faf00fe514ee081f0106808185c92e1e544631c"
+        },
+        {
+          "headline": "Stocks Rise as Consumer Spending Offsets Hot Inflation; Super Micro, Disney Gain and Hub Group Sinks",
+          "url": "https://finnhub.io/api/news?id=b44b6ed26ad5f75200747d4152aea05d9e030e04794d4d20c84b1079705c22ae"
+        }
+      ],
+      "score": 15.7
+    },
+    {
+      "ticker": "LMT",
+      "price": 620.5599975585938,
+      "1D": 0.009467429184165847,
+      "1W": 0.0730762764268881,
+      "1M": 0.09195896090042953,
+      "6M": 0.2775632189136436,
+      "1J": 0.3170550858366889,
+      "news": [
+        {
+          "headline": "Lockheed Martin (LMT) Lands $276 Million F 35 Contract Modification",
+          "url": "https://finnhub.io/api/news?id=3bb78f2d355610b5ab3d44546d37a2dd9bf61969a578aca61a93927980c65fb6"
+        },
+        {
+          "headline": "Lockheed Martin's Latest Navy Win Holds a Telling Clue",
+          "url": "https://finnhub.io/api/news?id=cd7fa9386facd8b9b21962b249d75ae762445b20475195902adb4aeb0c5e7e86"
+        }
+      ],
+      "score": 15.4
+    },
+    {
+      "ticker": "WELL",
+      "price": 262.80999755859375,
+      "1D": 0.016083525073556627,
+      "1W": 0.03811816146662782,
+      "1M": 0.09081478250097469,
+      "6M": 0.19546490725342897,
+      "1J": 0.42651139584716485,
+      "news": [
+        {
+          "headline": "Ventas: The Senior Housing Boom Is Just Getting Started",
+          "url": "https://finnhub.io/api/news?id=7413671a8ec43883231c99b27a17b214580bcc1cfb422e0e2be7ead2d926ae85"
+        },
+        {
+          "headline": "Citi Reveals Its Top REIT Stocks for 2027",
+          "url": "https://finnhub.io/api/news?id=5f7cac3d6bccbf7af38d150659cbc4fc0db48f5a89a64f3b2b8c0c6a850da232"
+        }
+      ],
+      "score": 15.3
+    },
+    {
+      "ticker": "CVX",
+      "price": 208.5,
+      "1D": 0.001008241973385137,
+      "1W": 0.08137546102420419,
+      "1M": 0.011301362233826938,
+      "6M": 0.23689789935873332,
+      "1J": 0.43579850189674424,
+      "news": [
+        {
+          "headline": "Why Is Chevron (CVX) Exploring Gas In Kazakhstan With Global Partners?",
+          "url": "https://finnhub.io/api/news?id=bdf41c7fdbd4df693f102de1ab8365b264b11079aba57c1c70d8c03be102daa6"
+        },
+        {
+          "headline": "Sector Update: Energy",
+          "url": "https://finnhub.io/api/news?id=815aed77e5a3dc95c07902acca16f6fd700cf718606414430e1d792ab177373b"
+        }
+      ],
+      "score": 15.3
+    },
+    {
+      "ticker": "ADP",
+      "price": 312.5,
+      "1D": 0.00044824771098613323,
+      "1W": 0.02495977233081057,
+      "1M": 0.040640994202389834,
+      "6M": 0.4390978430537319,
+      "1J": 0.25066976174863176,
+      "news": [
+        {
+          "headline": "Global Hiring Launch Might Change The Case For Investing In ADP Stock",
+          "url": "https://finnhub.io/api/news?id=41fb35133a54b297ccdd5f69d561b59eb3cf19477b180b410e90f6737cc8a935"
+        },
+        {
+          "headline": "ADP (ADP) Stock May Be 9% Undervalued On Global Hiring Expansion",
+          "url": "https://finnhub.io/api/news?id=1b0337c48fd998f72601dc1f65b4c33ad70de30e914e27b0f856a2a01b3ced7e"
+        }
+      ],
+      "score": 15.1
+    },
+    {
+      "ticker": "V",
+      "price": 440.760009765625,
+      "1D": 0.0046499100548087965,
+      "1W": 0.05203365179294053,
+      "1M": 0.07659994219997453,
+      "6M": 0.3315962043652142,
+      "1J": 0.25708169146088805,
+      "news": [
+        {
+          "headline": "AI was supposed to slow hiring. But Visa\u2019s heaviest AI users are spending 29 times more on employmen",
+          "url": "https://finnhub.io/api/news?id=c22e86b657b5e8943c35ac235aae99040dad4e02d2967a89f26082a2dc2b9178"
+        },
+        {
+          "headline": "Is The GARP ETF Riskier Than The S&P 500?",
+          "url": "https://finnhub.io/api/news?id=4e9b03b4ea6a34ebba7fcbe0cc145ad18a42dac8f49199a4cad9b90aaf6ea3c6"
+        }
+      ],
+      "score": 14.4
+    },
+    {
+      "ticker": "CME",
+      "price": 319.6499938964844,
+      "1D": 0.0075649925815110325,
+      "1W": 0.04106951863153554,
+      "1M": 0.054272275915741484,
+      "6M": 0.39182831848117666,
+      "1J": 0.20451232233390607,
+      "news": [
+        {
+          "headline": "CME vs. PayPal: Which Stock Is a Better Buy for 2027?",
+          "url": "https://finnhub.io/api/news?id=840904dd85bbfa635a4209dd40ecfb7eae7ecfeee8a02a2dd762ee6f3b722ef1"
+        },
+        {
+          "headline": "CME Group: Market Uncertainty, But Certainly Fairly Priced",
+          "url": "https://finnhub.io/api/news?id=f1644961ccc9d3a06af6964fb4a9f3b8b992b334d748b034ef93279d7da6c5c3"
+        }
+      ],
+      "score": 14.0
+    },
+    {
+      "ticker": "VZ",
+      "price": 50.86000061035156,
+      "1D": 0.008926815399753561,
+      "1W": 0.06334933437802173,
+      "1M": 0.09494079171104486,
+      "6M": 0.14994321286825385,
+      "1J": 0.35883190944167265,
+      "news": [
+        {
+          "headline": "An $850,000 Portfolio in Realty Income, Omega Healthcare and Verizon Pays $47,314 a Year in Dividend",
+          "url": "https://finnhub.io/api/news?id=12c2381a6c8eeebe6d8764d300811a096707868e8bb6895437f1e3b9be8bf726"
+        },
+        {
+          "headline": "Does FDL Protect Your Stocks In A Crash?",
+          "url": "https://finnhub.io/api/news?id=87ebf55ce25110747b817cfa11ab5c8c73207784938ba31366600afc53a57355"
+        }
+      ],
+      "score": 13.5
+    },
+    {
+      "ticker": "MA",
+      "price": 673.3699951171875,
+      "1D": 0.005209873722063897,
+      "1W": 0.047818342724209505,
+      "1M": 0.059624245944756016,
+      "6M": 0.3663180164655498,
+      "1J": 0.17584551411894672,
+      "news": [
+        {
+          "headline": "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027",
+          "url": "https://finnhub.io/api/news?id=5e359869b877e61db7b120a0194f0190ed61e5a9b1b93f198df09dc8af31f146"
+        },
+        {
+          "headline": "Starbucks reveals a major holiday shopping trend ahead of Christmas Eve",
+          "url": "https://finnhub.io/api/news?id=f9859206995f5aee932850c27107b3474cb1584ee81deefde8a11ca73ec6b3b1"
+        }
+      ],
+      "score": 13.1
+    },
+    {
+      "ticker": "XOM",
+      "price": 159.17999267578125,
+      "1D": 0.0032141836057306577,
+      "1W": 0.08359427698785467,
+      "1M": 0.014531541542322281,
+      "6M": 0.17766216671586754,
+      "1J": 0.3682644958275686,
+      "news": [
+        {
+          "headline": "Energy Stocks Still Look Cheap Heading Into 2027",
+          "url": "https://finnhub.io/api/news?id=34c9256ad5703a20d42c469e91185a596dc7c4ee5e08b444f264d7d12ed1e2a0"
+        },
+        {
+          "headline": "Two Retirees Each Collect $6,000 a Month in Dividends. One Owes the IRS About $10,000 a Year. The Ot",
+          "url": "https://finnhub.io/api/news?id=c0b66094a1fde311618a909bff7a7ef48f6093bbeed288272741799d4a8b47d5"
+        }
+      ],
+      "score": 12.9
+    },
+    {
+      "ticker": "OKE",
+      "price": 93.23999786376953,
+      "1D": 0.009309381207193566,
+      "1W": 0.09027129938889011,
+      "1M": 0.1147776009585818,
+      "6M": 0.09269683340046556,
+      "1J": 0.3322761523919078,
+      "news": [
+        {
+          "headline": "ABM Industries or ONEOK: Only One Gets My Dividend Dollars for the Next 20 Years",
+          "url": "https://finnhub.io/api/news?id=a3dfb882941f12708031185d90cbbca03399e895dec08fc4d161eb46f0c66257"
+        },
+        {
+          "headline": "A 67-Year-Old With $750,000 in ONEOK, UDR and Lincoln National Collects $2,898 a Month in Dividends.",
+          "url": "https://finnhub.io/api/news?id=ce2e8b065dec9d2338941a674c43b1002a6e89e70bbfc8c1948d0167aafaafcb"
+        }
+      ],
+      "score": 12.8
+    },
+    {
+      "ticker": "ICE",
+      "price": 180.25999450683594,
+      "1D": 0.007883636316479816,
+      "1W": 0.03842386260532116,
+      "1M": 0.04997839341965418,
+      "6M": 0.3951465252835431,
+      "1J": 0.12787182714655712,
+      "news": [
+        {
+          "headline": "Is Intercontinental Exchange (ICE) Priced Above Fair Value Now?",
+          "url": "https://finnhub.io/api/news?id=1ba1e9e13073696ba9b78e2ef9a7378805e875e681842b158f0b52d7ca7034df"
+        },
+        {
+          "headline": "Why Is Intercontinental Exchange (ICE) Accepting USDC As Futures Margin?",
+          "url": "https://finnhub.io/api/news?id=49213a5a9ac08f2cf0520fc1773998d959f41e04efc4a032d5718001bea048e9"
+        }
+      ],
+      "score": 12.4
+    },
+    {
+      "ticker": "AVGO",
+      "price": 399.6499938964844,
+      "1D": 0.027536358790175058,
+      "1W": 0.1100898440205269,
+      "1M": 0.27694847120405475,
+      "6M": 0.0498501471672263,
+      "1J": 0.1525073269676589,
+      "news": [
+        {
+          "headline": "Michael Burry Has a Bullish Message for Broadcom Stock Fans",
+          "url": "https://finnhub.io/api/news?id=b9342600ed06f4f1b410752e5d0028a912e0f684cebb2684ecae9937648f0f0d"
+        },
+        {
+          "headline": "Wall Street Wrap \u2013 Analysts Favor SPCX, AVGO, DG, While NKE, NBIS And COIN Lose Confidence",
+          "url": "https://finnhub.io/api/news?id=7bb0875591006250c1870b873320afa6c3e5161a4a7710171cf53fdc51c69286"
+        }
+      ],
+      "score": 12.3
+    },
+    {
+      "ticker": "ABBV",
+      "price": 290.739990234375,
+      "1D": 0.008918265908625184,
+      "1W": 0.02193318184314587,
+      "1M": 0.00793890771514389,
+      "6M": 0.2542353624600316,
+      "1J": 0.308804871127897,
+      "news": [
+        {
+          "headline": "Is AbbVie the Next Big Weight Loss Stock?",
+          "url": "https://finnhub.io/api/news?id=2643af6454314b6c1017dd6d460a94bedeb24e00884970017b6792624acda24a"
+        },
+        {
+          "headline": "After a 28% Sell-Off, Viking Therapeutics Faces a Make-or-Break Year",
+          "url": "https://finnhub.io/api/news?id=faae4de9162d45775be8cbdb77012845bcecc2af75436122891e4e37939d4605"
+        }
+      ],
+      "score": 12.0
+    },
+    {
+      "ticker": "MRK",
+      "price": 137.8800048828125,
+      "1D": 0.012409152001692259,
+      "1W": 0.026886128662259836,
+      "1M": 0.024275015809994863,
+      "6M": 0.15735987425959952,
+      "1J": 0.3482728884258088,
+      "news": [
+        {
+          "headline": "Moderna (MRNA) Is Up 717%, But The Story Isn't Finished",
+          "url": "https://finnhub.io/api/news?id=a4e6a5ad960299ddb8a7b56e94ab5f074ad845ff80407c66f55b49af0f17f445"
+        },
+        {
+          "headline": "Can Moderna (MRNA) Justify A Premium On Future Cash Flow?",
+          "url": "https://finnhub.io/api/news?id=8dedeaf539c4dff9c1044f5808c56ef047bd78b6bd2c98eac1d7e350b604bad9"
+        }
+      ],
+      "score": 11.4
+    },
+    {
+      "ticker": "CTAS",
+      "price": 225.1199951171875,
+      "1D": 0.0036557826762065276,
+      "1W": 0.03460636475035235,
+      "1M": 0.006437779365870683,
+      "6M": 0.32347642181553043,
+      "1J": 0.1924821268692214,
+      "news": [
+        {
+          "headline": "Can Sunbelt Rentals' Business Pay For Its Spending?",
+          "url": "https://finnhub.io/api/news?id=6d6993cd0195149460e84b4c496a7130e4159a856adc87c669ba5e9dbce78295"
+        },
+        {
+          "headline": "Hospital Linen Supply and Management Services Market Forecast to Grow from $11.1 Billion (2025) to $",
+          "url": "https://finnhub.io/api/news?id=fe3aecd0b1d157ddb3579db7c30d0ee29e657bb6dca6f9dd2c26f9b0366f7963"
+        }
+      ],
+      "score": 11.2
+    },
+    {
+      "ticker": "DLTR",
+      "price": 148.05999755859375,
+      "1D": 0.0070738216290993465,
+      "1W": 0.009201763908030411,
+      "1M": 0.06441402632585269,
+      "6M": 0.2405529907962077,
+      "1J": 0.23868484121693473,
+      "news": [
+        {
+          "headline": "Some retailers cut costs to avoid holiday price hikes that might turn off US shoppers",
+          "url": "https://finnhub.io/api/news?id=68770f49a81f743cd2f8db88cbbf63f2a7250968d556bac4a84e3e73f56a44ff"
+        },
+        {
+          "headline": "Should One Number Scare You About Walmart Stock?",
+          "url": "https://finnhub.io/api/news?id=159f17adaa55616168bee24b30e2a7fd4a78d0c2869b80f1519b170119e930f4"
+        }
+      ],
+      "score": 11.2
+    },
+    {
+      "ticker": "MO",
+      "price": 76.83000183105469,
+      "1D": 0.005628276133347035,
+      "1W": 0.02823876573715756,
+      "1M": 0.04105689233063934,
+      "6M": 0.08307297775262504,
+      "1J": 0.3961888502177901,
+      "news": [
+        {
+          "headline": "Altria Update Regarding Best and Final* Proposal for Imperial Brands plc",
+          "url": "https://finnhub.io/api/news?id=bc2a1715a667f5af18f3ad260da6677f12a0e335bcacc97c48c3a79450cb2b36"
+        },
+        {
+          "headline": "Altria, Japan Tobacco's Final $38.6 Billion Offer for Imperial Brands Wins Board's Conditional Suppo",
+          "url": "https://finnhub.io/api/news?id=bc7ad54ec02be0ef2b2eae32383e00efa2ab5d2415889f89e6f616706471fc1f"
+        }
+      ],
+      "score": 11.1
+    },
+    {
+      "ticker": "DE",
+      "price": 638.0800170898438,
+      "1D": 0.011589006027943586,
+      "1W": 0.0564063621022423,
+      "1M": 0.007977485362863307,
+      "6M": 0.06743319367796452,
+      "1J": 0.38427051362839304,
+      "news": [
+        {
+          "headline": "Landscaping Products Market Forecast to Grow from $118 Billion (2026) to $187.02 Billion by 2033, Pr",
+          "url": "https://finnhub.io/api/news?id=e77c9e89cd1c98e986e32c7d1c11ff4933d611c72e5b8fdab5ab9e676353a062"
+        },
+        {
+          "headline": "Can Caterpillar's Construction Segment Drive Long-Term Growth?",
+          "url": "https://finnhub.io/api/news?id=9b8021c8f78420150bf5ed5d7261cac525106d11120dffda3f9d173943946e4b"
+        }
+      ],
+      "score": 10.6
+    },
+    {
+      "ticker": "KMI",
+      "price": 33.58000183105469,
+      "1D": 0.009621272569767617,
+      "1W": 0.08602851708270658,
+      "1M": 0.09846261584163803,
+      "6M": 0.049239971736732044,
+      "1J": 0.2773362532478293,
+      "news": [
+        {
+          "headline": "Midstream 2027 EBITDA Guidance Builds On Strong 2026",
+          "url": "https://finnhub.io/api/news?id=819fc79c36403f1051c637048da00fb59441115731f5e9d21d688f48aef31ef7"
+        },
+        {
+          "headline": "Congress Could Slam the Brakes on the AI Boom in 2027. Here's What That Means for These 3 Stocks.",
+          "url": "https://finnhub.io/api/news?id=b85ae044a93592f48c3d7e98a8cccf46d5d15936ecb5da7d1d93ac266f9e3128"
+        }
+      ],
+      "score": 10.4
+    },
+    {
+      "ticker": "AMT",
+      "price": 201.17999267578125,
+      "1D": 0.002591393422614915,
+      "1W": 0.028474986187055545,
+      "1M": 0.12196751667480764,
+      "6M": 0.16562599432045483,
+      "1J": 0.19973116332464996,
+      "news": [
+        {
+          "headline": "Top 3 Real Estate Stocks That May Collapse This Quarter",
+          "url": "https://finnhub.io/api/news?id=4bc5e3ce38cebb351481ef9e043730400b86d82d8369f426baafa0d7de75751c"
+        },
+        {
+          "headline": "Consumer Staples Only Sector Lower In Monday Trading As Consumer Staples Falls 1.02%",
+          "url": "https://finnhub.io/api/news?id=1af01c80627e1f0c3fac27c8fe608fb0143ccb11cb76f565ad25ba38d70aee72"
+        }
+      ],
+      "score": 10.4
+    },
+    {
+      "ticker": "AMZN",
+      "price": 273.239990234375,
+      "1D": 0.0015027807876271534,
+      "1W": 0.09169362564969041,
+      "1M": 0.06989306898228555,
+      "6M": 0.16634646028601746,
+      "1J": 0.17704829392947474,
+      "news": [
+        {
+          "headline": "Amazon vs. Walmart: The Holiday Shopping Boom Is Heating Up. Which Stock Wins in 2027?",
+          "url": "https://finnhub.io/api/news?id=cdb8de903ac6df04d90e04775eba188f16142904a6a38eeef431162eef71b020"
+        },
+        {
+          "headline": "Anthony Scaramucci Slams Alexandria Ocasio-Cortez Over Amazon\u2019s Abandoned New York HQ, Calls Her Mis",
+          "url": "https://finnhub.io/api/news?id=cf46929e266b7791af898b7eb761bb7eb823693d84d13b3751f9ad42ddf050ad"
+        }
+      ],
+      "score": 10.1
+    },
+    {
+      "ticker": "EMR",
+      "price": 164.39999389648438,
+      "1D": 0.015504320935814591,
+      "1W": 0.04766757465473489,
+      "1M": 0.038468804445762145,
+      "6M": 0.17044420663078605,
+      "1J": 0.23149638087591878,
+      "news": [
+        {
+          "headline": "What Matters Now For Vertiv Stock?",
+          "url": "https://finnhub.io/api/news?id=36326d4a125f0c0556fc4881d8b6a5f8cfc70eba0d5a7d5cec59668d015caea0"
+        },
+        {
+          "headline": "Can GEV Gain From the Growing Demand for Sustainable Grid Technology?",
+          "url": "https://finnhub.io/api/news?id=ec3fb865eda7f9f5a69e51419915bd9662fac8fa4cdff7ab94506b03b1b39891"
+        }
+      ],
+      "score": 10.1
+    },
+    {
+      "ticker": "PG",
+      "price": 175.1300048828125,
+      "1D": 0.006841453516749929,
+      "1W": 0.013601146661179462,
+      "1M": 0.032606123704509965,
+      "6M": 0.16814902548228186,
+      "1J": 0.25864823610472776,
+      "news": [
+        {
+          "headline": "Is Kimberly-Clark Stock's Dividend Safe?",
+          "url": "https://finnhub.io/api/news?id=95dc560084255b51d011cb6d8b1beb591fd65a05a675643c77a1b00ac2eecd77"
+        },
+        {
+          "headline": "Bed Bath & Beyond parent company names CFO",
+          "url": "https://finnhub.io/api/news?id=223c14ed247e72d4f2df852b6a80631b43eda680b23e520d98dae75b958c574d"
+        }
+      ],
+      "score": 9.6
+    },
+    {
+      "ticker": "UNP",
+      "price": 288.8999938964844,
+      "1D": 0.014467291013581598,
+      "1W": 0.047688101165854486,
+      "1M": 0.0047595844162350185,
+      "6M": 0.12175732926562365,
+      "1J": 0.2584194668635294,
+      "news": [
+        {
+          "headline": "Union Pacific fumbles latest STB directives for Norfolk Southern merger",
+          "url": "https://finnhub.io/api/news?id=7085c7dd586dfa33e762dc5afc52530f23a825065b71b156fbed5324f30261fd"
+        },
+        {
+          "headline": "3 Railroad Stocks That Keep Paying Dividends Through Economic Booms and Busts",
+          "url": "https://finnhub.io/api/news?id=e3a25f8f8dbdf21ae57632a2e181f7a5c95ac043e8b1165b6a4ac4d3e44ab2f3"
+        }
+      ],
+      "score": 8.9
+    },
+    {
+      "ticker": "FAST",
+      "price": 52.060001373291016,
+      "1D": 0.016399846399229732,
+      "1W": 0.016003116080474625,
+      "1M": 0.0,
+      "6M": 0.13728997616537453,
+      "1J": 0.27478414857692,
+      "news": [
+        {
+          "headline": "The Winners Inside SCHD - December 2026",
+          "url": "https://finnhub.io/api/news?id=cc6ad7b8f67eb54417bd83478ac914f243a76926e6b4933902f19fc80c6f6b4e"
+        },
+        {
+          "headline": "Better Dividend Stock for Retirees: UPS vs. Fastenal",
+          "url": "https://finnhub.io/api/news?id=b090c7ef2374a6d7ff79a35bed1e7f4c6c5c8b97b832854dfc0fa72bf661a2e1"
+        }
+      ],
+      "score": 8.9
+    },
+    {
+      "ticker": "RTX",
+      "price": 209.38999938964844,
+      "1D": 0.012328384726869588,
+      "1W": 0.06500177376340441,
+      "1M": 0.0750628679801013,
+      "6M": 0.13953003068013983,
+      "1J": 0.14375102726515926,
+      "news": [
+        {
+          "headline": "Want Nearly $5,000 a Year In Passive Income? Invest $100,000 In Each of These 3 Defense Giants",
+          "url": "https://finnhub.io/api/news?id=0409830cc45856de7093b8a0ed7d06545be944102279727e5e9d22507db28a5f"
+        },
+        {
+          "headline": "Can Kratos Defense's $200M Funding Expand Its Hypersonic Programs?",
+          "url": "https://finnhub.io/api/news?id=80dfd95070a99a96e764d78a29ee0a589ddf403a5cba97a0b56812f6bb953ae8"
+        }
+      ],
+      "score": 8.7
+    },
+    {
+      "ticker": "UPS",
+      "price": 113.9800033569336,
+      "1D": 0.006979423080552493,
+      "1W": 0.05840840164294463,
+      "1M": 0.05041011070883338,
+      "6M": 0.1071404380514086,
+      "1J": 0.2092938338232161,
+      "news": [
+        {
+          "headline": "UPS (UPS) Stock Could Be Undervalued After Cash Flow Rebound",
+          "url": "https://finnhub.io/api/news?id=901f63ddd48e640b60c045f4a1dbc9e4fadbc5eb5abf016f75788c0401186ae1"
+        },
+        {
+          "headline": "A $400,000 Portfolio in Americold Realty Trust, UPS and First Interstate BancSystem Pays $23,480 a Y",
+          "url": "https://finnhub.io/api/news?id=5e0558dd65d8e525e4e1ad937a75e71debf59d8a50eac5779bcf39365526477b"
+        }
+      ],
+      "score": 8.6
+    },
+    {
+      "ticker": "CMCSA",
+      "price": 27.100000381469727,
+      "1D": 0.006312665219735342,
+      "1W": 0.05900743336764424,
+      "1M": 0.0962783630349652,
+      "6M": 0.23216549006446488,
+      "1J": 0.03690853625117287,
+      "news": [
+        {
+          "headline": "Netflix Stock Gets a Fresh Revenue Play Beyond Streaming",
+          "url": "https://finnhub.io/api/news?id=8d1cbf3a65d262e6966fa6b9a0e290d13ddc0d7d95905d2da24e6ca25391c8a1"
+        },
+        {
+          "headline": "Has Netflix outgrown its winning formula?",
+          "url": "https://finnhub.io/api/news?id=9edde89eafcb0889c2a7cd752a51938c3f1a48a29406a428a039a0676c3523f5"
+        }
+      ],
+      "score": 8.6
+    },
+    {
+      "ticker": "BRK-B",
+      "price": 585.4199829101562,
+      "1D": 0.002139788137988334,
+      "1W": 0.04882025338934465,
+      "1M": 0.022817803293100347,
+      "6M": 0.1831207651394165,
+      "1J": 0.16964690313444927,
+      "news": [],
+      "score": 8.5
+    },
+    {
+      "ticker": "GD",
+      "price": 379.1700134277344,
+      "1D": 0.0022733099169746983,
+      "1W": 0.05624269269459461,
+      "1M": 0.0900701972737197,
+      "6M": 0.11141720813099518,
+      "1J": 0.12270603331998095,
+      "news": [
+        {
+          "headline": "3 Dividend Aristocrats to Buy for Sustainable Payout Growth in 2027",
+          "url": "https://finnhub.io/api/news?id=6eb9ea6a6b5882008131206c14643a016141b6d0518915085f2c7e1436b95cc6"
+        },
+        {
+          "headline": "Bombardier: Production Setbacks Test An Expensive Stock",
+          "url": "https://finnhub.io/api/news?id=5b589a77071cae06ff2128376a8eb9e65ac4fcf6183bf4ff4ad6c694148d6607"
+        }
+      ],
+      "score": 7.7
+    },
+    {
+      "ticker": "CCI",
+      "price": 90.51000213623047,
+      "1D": 0.0015491798759930053,
+      "1W": 0.03110051714397462,
+      "1M": 0.12810896568486585,
+      "6M": 0.13197168421732608,
+      "1J": 0.08946288930487883,
+      "news": [
+        {
+          "headline": "Crown Castle (CCI) Stock May Be A Bargain As Cash Flow Holds Up",
+          "url": "https://finnhub.io/api/news?id=aee7e5f69aff636ea2a98b29480c2282ac361c76177bd6c9af31690f35b00a8b"
+        },
+        {
+          "headline": "Only 3 Shopping Days Until Christmas: These High-Yield Dividend Stocks Are on the Clearance Rack",
+          "url": "https://finnhub.io/api/news?id=f4d28762f119eaa47ff81f9d953d2ebbfa4405811cd82d6930d7a1e9e0482cbc"
+        }
+      ],
+      "score": 7.6
+    },
+    {
+      "ticker": "DD",
+      "price": 151.11000061035156,
+      "1D": 0.0048543403633211114,
+      "1W": 0.01450153545729808,
+      "1M": 0.002900296987008768,
+      "6M": 0.10547109201374412,
+      "1J": 0.24735548575522126,
+      "news": [
+        {
+          "headline": "DuPont: A Continued Transition Story Finalizing Its Transition",
+          "url": "https://finnhub.io/api/news?id=d7b433d3716d3c95a49f928fa188948dc4313313a75884649fbb83eeb726ad44"
+        },
+        {
+          "headline": "Rio Tinto Nearly Doubles Stake in McEwen Copper With $228M Deal",
+          "url": "https://finnhub.io/api/news?id=5db150f72f331ee6832661a09b3a050e5936cbeda4bb9ba6fb0e0d12b5c32b6b"
+        }
+      ],
+      "score": 7.5
+    },
+    {
+      "ticker": "DVN",
+      "price": 42.86000061035156,
+      "1D": 0.0028076492085217513,
+      "1W": 0.08698960889243366,
+      "1M": 0.054977854885911046,
+      "6M": 0.017340481478423004,
+      "1J": 0.21131320222902056,
+      "news": [
+        {
+          "headline": "The Winners Inside SCHD - December 2026",
+          "url": "https://finnhub.io/api/news?id=cc6ad7b8f67eb54417bd83478ac914f243a76926e6b4933902f19fc80c6f6b4e"
+        },
+        {
+          "headline": "Devon Energy (DVN) Is Doubling Its Buybacks. Can Oil Prices Cooperate?",
+          "url": "https://finnhub.io/api/news?id=0323c804aca878eb29419b136cf349f9aa3fb580cc9e098c1d1188cb3bd3cc68"
+        }
+      ],
+      "score": 7.5
+    },
+    {
+      "ticker": "SLB",
+      "price": 46.380001068115234,
+      "1D": 0.0023773635025565562,
+      "1W": 0.10692122623120488,
+      "1M": 0.010780168447302419,
+      "6M": 0.006215522195562476,
+      "1J": 0.24145599360884307,
+      "news": [
+        {
+          "headline": "SLB Starts Three-Year Well Intervention Program in Venezuela Oilfields",
+          "url": "https://finnhub.io/api/news?id=f2b7a3aa6fd7a4df657a14d09f3c9db6176dfa4107af22adab315c25969ebe19"
+        },
+        {
+          "headline": "Disney To Rally Over 21%? Here Are 10 Top Analyst Forecasts For Wednesday",
+          "url": "https://finnhub.io/api/news?id=56110825a1d6a87f7fa6e8e9024d46ff9ca81530acf73d05edde7f49f2da7c16"
+        }
+      ],
+      "score": 7.4
+    },
+    {
+      "ticker": "DG",
+      "price": 140.64999389648438,
+      "1D": 0.0012101236767904232,
+      "1W": 0.024622929400618734,
+      "1M": 0.04821882228251846,
+      "6M": 0.19216107145060454,
+      "1J": 0.06780120463085736,
+      "news": [
+        {
+          "headline": "Wall Street Wrap \u2013 Analysts Favor SPCX, AVGO, DG, While NKE, NBIS And COIN Lose Confidence",
+          "url": "https://finnhub.io/api/news?id=7bb0875591006250c1870b873320afa6c3e5161a4a7710171cf53fdc51c69286"
+        },
+        {
+          "headline": "Dollar Tree vs Dollar General: margins, valuation, and cash flow compared",
+          "url": "https://finnhub.io/api/news?id=8bad778ea3d86bef7043ae3aed60c1254aec1b276c777498fa519ad9371e4e0b"
+        }
+      ],
+      "score": 6.7
+    },
+    {
+      "ticker": "NEM",
+      "price": 107.80000305175781,
+      "1D": 0.012111547175422848,
+      "1W": 0.04802646716015187,
+      "1M": 0.07298604414232839,
+      "6M": 0.15171076736229272,
+      "1J": 0.0335341387347175,
+      "news": [
+        {
+          "headline": "Is Southern Copper Stock Paying You Enough For The Swings?",
+          "url": "https://finnhub.io/api/news?id=34f35d2f341793329000dfc3e0ea2e2d922ac441ef674b44ece1ac4d4504870f"
+        },
+        {
+          "headline": "Is It Worth Investing in Newmont (NEM) Based on Wall Street's Bullish Views?",
+          "url": "https://finnhub.io/api/news?id=29c8d3c203e105e3b189fa36ea085774a64971a65f9ce2276c57deeca7f57acf"
+        }
+      ],
+      "score": 6.4
+    },
+    {
+      "ticker": "T",
+      "price": 24.18000030517578,
+      "1D": 0.00960332087305118,
+      "1W": 0.07802050718635893,
+      "1M": 0.08430498351725706,
+      "6M": 0.10776792952177776,
+      "1J": 0.035719470673178065,
+      "news": [
+        {
+          "headline": "What Is Going On With AST SpaceMobile Stock Now?",
+          "url": "https://finnhub.io/api/news?id=2542b747edffb513eb4ecc5cac035c9cc9a25a6010b1234cdc346aa86a645f4f"
+        },
+        {
+          "headline": "AT&T or Newell Brands: The One Dividend Stock I\u2019d Hold for the Next 10 Years",
+          "url": "https://finnhub.io/api/news?id=1e861a010134db1cc0f61b427eb6f8b231917511b4418b02ef1ba736d6e629ad"
+        }
+      ],
+      "score": 6.3
+    },
+    {
+      "ticker": "NOC",
+      "price": 578.6099853515625,
+      "1D": 0.0020955332288526514,
+      "1W": 0.06291792365649436,
+      "1M": 0.07198620612761208,
+      "6M": 0.1606325164927371,
+      "1J": 0.014131706291664015,
+      "news": [
+        {
+          "headline": "Want Nearly $5,000 a Year In Passive Income? Invest $100,000 In Each of These 3 Defense Giants",
+          "url": "https://finnhub.io/api/news?id=0409830cc45856de7093b8a0ed7d06545be944102279727e5e9d22507db28a5f"
+        },
+        {
+          "headline": "Airborne Situational Awareness Systems Market Forecast to Grow from $6.49 Billion (2026) to $8.51 Bi",
+          "url": "https://finnhub.io/api/news?id=cb567ba35a8cd7a804cec865bdd32d72a4d036c8d3ca5fc99c39924408e3a4c1"
+        }
+      ],
+      "score": 6.2
+    },
+    {
+      "ticker": "MSCI",
+      "price": 643.5599975585938,
+      "1D": 0.0016966191498037093,
+      "1W": 0.01772755974611845,
+      "1M": 0.02536483101555208,
+      "6M": 0.12231349222779839,
+      "1J": 0.12300498915133305,
+      "news": [
+        {
+          "headline": "A $78 Billion Hedge Fund Bought These 3 Stocks Last Quarter",
+          "url": "https://finnhub.io/api/news?id=62450a51b4b1e43d6d1e4e1e8670b98be31294f34ce1daed234b96846b3089b5"
+        },
+        {
+          "headline": "CRE Sales Volume Dips Again In November, Dragging Down Prices",
+          "url": "https://finnhub.io/api/news?id=4927d9dadacc74221fc2831f09d0f540b96cc6c8837914b5e4bc21bed98c3fd5"
+        }
+      ],
+      "score": 5.8
+    },
+    {
+      "ticker": "PM",
+      "price": 183.8699951171875,
+      "1D": 0.007727657302629879,
+      "1W": 0.03816833879250089,
+      "1M": 0.007506822559931507,
+      "6M": 0.04588995700865208,
+      "1J": 0.17471371109135617,
+      "news": [
+        {
+          "headline": "South African Tobacco Industry Report 2026: Illicit Trade Takes 60-75% of Cigarette Sales as Produce",
+          "url": "https://finnhub.io/api/news?id=a8262b251fa8fc00d418f344be70152911b3372b006501bc52c29d3663c468a3"
+        },
+        {
+          "headline": "Altria vs. Philip Morris: Which Stock Should Investors Favor?",
+          "url": "https://finnhub.io/api/news?id=6b6c42c2e1772c382ec9484ad8f5c8f6daec8c3ace0aca75f07b308251bba0f4"
+        }
+      ],
+      "score": 5.5
+    },
+    {
+      "ticker": "YUM",
+      "price": 165.72999572753906,
+      "1D": 0.008765003957960451,
+      "1W": 0.004485060971803286,
+      "1M": 0.012388175060232789,
+      "6M": 0.09342848462041667,
+      "1J": 0.09305720825456736,
+      "news": [
+        {
+          "headline": "PepsiCo vs. Starbucks: Which Stock Is a Better Buy for 2027?",
+          "url": "https://finnhub.io/api/news?id=d1e0b91c1e44a8e93e2cdf0510a0af91e132e20c9d3f19a94250b47258e17b85"
+        },
+        {
+          "headline": "Darden Raised Its Dividend 8% This Year While Yum Brands Raised Its Payout Less Than 6%",
+          "url": "https://finnhub.io/api/news?id=d4faf33b745c1437bcd5afe3b8aa83a582945443e5c22a708da6f1ae551a54da"
+        }
+      ],
+      "score": 4.2
+    },
+    {
+      "ticker": "IR",
+      "price": 85.22000122070312,
+      "1D": 0.013076538732825814,
+      "1W": 0.032844491750203035,
+      "1M": 0.02748973610059394,
+      "6M": 0.08861285032128337,
+      "1J": 0.04730136004384244,
+      "news": [
+        {
+          "headline": "Caterpillar Stock And 2 Industrial Equipment Picks For The US Investment Boom",
+          "url": "https://finnhub.io/api/news?id=732bc5538c63c1b8e675739e3494dac4c3839e3b3decca1dbbe3843dae86ed96"
+        },
+        {
+          "headline": "Ingersoll Rand (NYSE:IR): A Quality Investing Candidate With Valuation Caveats",
+          "url": "https://finnhub.io/api/news?id=843299f9981605bb2fbccda274756f4fed3067d68844e5413aed51a582e2e2b5"
+        }
+      ],
+      "score": 4.2
+    },
+    {
+      "ticker": "HEI",
+      "price": 346.3699951171875,
+      "1D": 0.0010403899927818314,
+      "1W": 0.029178450989157667,
+      "1M": 0.030556348786583525,
+      "6M": 0.033392393768608135,
+      "1J": 0.025844941198885817,
+      "news": [
+        {
+          "headline": "Before You Buy Heico Stock, Settle This",
+          "url": "https://finnhub.io/api/news?id=8ec80c3117217d2186e6a4d707aab8b84294ebab41a696579812fb1dee244a42"
+        },
+        {
+          "headline": "Morgan Stanley Maintains Equal-Weight on Heico, Raises Price Target to $365",
+          "url": "https://finnhub.io/api/news?id=be1f56fc462cb34928a77f4028b5ca0a91c04d72f57eb4b52c64e3a1b3cc7850"
+        }
+      ],
+      "score": 2.4
+    },
+    {
+      "ticker": "PEP",
+      "price": 139.6999969482422,
+      "1D": 0.0035197917588074535,
+      "1W": 0.026451070413534467,
+      "1M": 0.00704583920294109,
+      "6M": 0.003066704297001508,
+      "1J": 0.012639720246492075,
+      "news": [
+        {
+          "headline": "Prediction: Here's What $10,000 in PepsiCo Could Pay You in Dividends by 2036",
+          "url": "https://finnhub.io/api/news?id=4d25d759fe9e7cff21def0f4ebec8d5f888032012ec7eb604aa7c4b1afc17ce8"
+        },
+        {
+          "headline": "PepsiCo vs. Starbucks: Which Stock Is a Better Buy for 2027?",
+          "url": "https://finnhub.io/api/news?id=d1e0b91c1e44a8e93e2cdf0510a0af91e132e20c9d3f19a94250b47258e17b85"
+        }
+      ],
+      "score": 1.1
+    }
+  ]
 }
